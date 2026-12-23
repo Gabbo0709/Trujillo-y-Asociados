@@ -5,24 +5,29 @@ import type { Service } from "@shared/types/service.type";
 
 const services: Service[] = [
     {
-        title: "Asesoría Legal",
-        description: "Brindamos asesoría en caso de tener algún conflicto con la empresa ya sea por despido injustificado o por incumplimiento en sus obligaciones del patrón tales como retraso o falta de pago de salario, reducción de salario, modificación unilateral de las condiciones de trabajo, falta de pago de prestaciones de ley."
+        title: "Asesoría a trabajadores y conflictos",
+        description: "Ofrecemos asesoría a trabajadores como alternativa privada, ágil y personalizada frente a la saturación de instancias gratuitas como la PROFEDET. Lo respaldamos ante despido injustificado, renuncia forzada, despido por embarazo, retraso o reducción de salario, acoso laboral, modificación unilateral de condiciones de trabajo, falta de pago de horas extra, PTU (reparto de utilidades) o incumplimiento patronal."
     },
     {
-        title: "Instancia conciliatoria prejudicial",
-        description: "Llevamos a cabo la solicitud de conciliación ante el Centro de Conciliación Laboral en caso de despido injustificado o ante la falta de pago de prestaciones o salarios, asesoramos al trabajador durante todo el procedimiento para obtener el pago de su liquidación y prestaciones, antes de presentar una demanda ante los Tribunales Laborales."
+        title: "Conciliación ante el CCL CDMX y Edomex",
+        description: "Preparamos y tramitamos su solicitud de conciliación prejudicial obligatoria ante el Centro de Conciliación Laboral de la Ciudad de México (CCL CDMX), del Estado de México o en el ámbito federal. Lo acompañamos en cada audiencia para negociar el pago íntegro de su liquidación, finiquito y prestaciones sin necesidad de un juicio prolongado."
     },
     {
-        title: "Despido injustificado",
-        description: "Elaboración y presentación de demandas ante el Tribunal Laboral por despido injustificado o por rescisión de la relación de trabajo por causas imputables al patrón, para exigir el pago de una indemnización o reinstalación en su empleo, así como el pago de salarios caídos, intereses, prima de antigüedad, aguinaldo, vacaciones, prima vacacional y cualquier otra prestación o salarios que no le hayan sido pagados, llevando a cabo el trámite del juicio en todas sus etapas hasta obtener una sentencia definitiva."
+        title: "Demanda por despido injustificado",
+        description: "Elaboramos y presentamos demandas laborales ante los Tribunales Laborales de la CDMX (PJCDMX), Estado de México y Federales por despido injustificado o rescisión imputable al patrón. Exigimos indemnización constitucional (3 meses de salario) o reinstalación, salarios caídos, intereses, prima de antigüedad, aguinaldo, vacaciones, prima vacacional y prestaciones adeudadas hasta obtener sentencia definitiva."
+    },
+    {
+        title: "Contratos individuales y seguridad social",
+        description: "Revisamos sus contratos individuales de trabajo, recibos de nómina y semanas cotizadas ante el IMSS, INFONAVIT y AFORE. Detectamos irregularidades en seguridad social, registro con salario inferior al real, incapacidades o riesgos de trabajo no reconocidos y esquemas de simulación laboral."
     }
 ];
 ---
 
-<BaseLayout title="Asesoría a Trabajadores" description="Brindamos representación y asesoría legal especializada a trabajadores para salvaguardar sus derechos y prestaciones de ley.">
+<BaseLayout title="Abogado Laboral en CDMX: Despido" description="Abogado laboral en CDMX y Edomex para trabajadores: despido injustificado, finiquito, liquidación, contratos individuales y seguridad social IMSS.">
     <ServiceDetail 
-        title="Asesoría a Trabajadores" 
-        description="Brindamos representación y asesoría legal especializada a trabajadores para salvaguardar sus derechos y prestaciones de ley." 
+        title="Defensa Laboral para Trabajadores" 
+        subtitle="Despido injustificado, finiquitos y conciliación en CDMX y Estado de México"
+        description="Abogados laborales para trabajadores en CDMX y Estado de México: defendemos su caso por despido injustificado, liquidaciones, seguridad social y demandas conforme a la Ley Federal del Trabajo (LFT). Recuerde que dispone de 2 meses (60 días) a partir del despido para reclamar." 
         services={services} 
     />
 </BaseLayout>

@@ -25,7 +25,7 @@ const defaultTestimonials: TestimonialItem[] = [
     rating: 4
   },
   {
-    quote: "Conseguir el arreglo con un trabajador se volvió un problema para nuestro negocio, tener el respaldo legal de los abogados fue un alivio. El acuerdo nos evitó un juicio largo y conflictos de operaciones.Gran trabajo y apoyo.",
+    quote: "Conseguir el arreglo con un trabajador se volvió un problema para nuestro negocio, tener el respaldo legal de los abogados fue un alivio. El acuerdo nos evitó un juicio largo y conflictos de operaciones. Gran trabajo y apoyo.",
     highlightedText: "El acuerdo nos evitó un juicio largo y conflictos de operaciones.",
     author: "Jacobo Ramírez",
     role: "Director de Operaciones (COO)",
@@ -40,7 +40,7 @@ const {
 } = Astro.props;
 
 // Process the raw PNG local asset through Astro's image optimizer pipeline to generate a lightweight WebP version
-const optimizedPleca = await getImage({ src: plecaPatternRaw, format: 'webp' });
+const optimizedPleca = await getImage({ src: plecaPatternRaw, format: 'webp', width: 1440, quality: 65 });
 ---
 
 <section id="testimonios" class="testimonials-section" aria-labelledby="testimonials-heading">

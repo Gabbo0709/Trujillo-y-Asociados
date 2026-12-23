@@ -5,48 +5,49 @@ import type { Service } from "@shared/types/service.type";
 
 const services: Service[] = [
     {
-        title: "Elaboración de Contratos de Trabajo",
-        description: "Elaboración, revisión y actualización de los contratos de trabajo a la medida de sus necesidades (por obra o tiempo determinado, por temporada o por tiempo indefinido, sujeto a prueba o capacitación inicial)."
+        title: "Contratos laborales y blindaje mercantil",
+        description: "Elaboración, revisión y actualización de contratos individuales de trabajo a la medida de su operación (por obra o tiempo determinado, temporada, tiempo indefinido, periodo a prueba o capacitación inicial), integrando blindaje de derecho mercantil en acuerdos de confidencialidad, no competencia y prestación de servicios especializados."
     },
     {
-        title: "Auditoría Legal Laboral",
-        description: "Auditoría legal interna para verificar el cumplimiento de las obligaciones patronales previstas en la Ley Federal del Trabajo, con la finalidad de prevenir conflictos o sanciones por parte de las autoridades."
+        title: "Auditoría laboral y cumplimiento normativo",
+        description: "Auditoría legal interna y compliance laboral para verificar el cumplimiento normativo patronal frente a la Ley Federal del Trabajo (LFT), obligaciones de seguridad social (IMSS e INFONAVIT), la STPS, la NOM-035 (riesgos psicosociales) y el padrón REPSE, preparando a su organización para inspecciones laborales y evitando multas o contingencias."
     },
     {
-        title: "Gestión de Documentación Laboral",
-        description: "Implementación de los documentos relativos a las condiciones generales de trabajo y comprobantes de pago de prestaciones, tales como recibos de nómina, de vacaciones, de aguinaldo, así como de los controles de horario y asistencia obligatorios."
+        title: "Gestión de documentación laboral",
+        description: "Implementación y estandarización de documentos relativos a las condiciones generales de trabajo y comprobantes de pago de prestaciones: recibos de nómina CFDI, constancias de vacaciones, aguinaldo, PTU y controles obligatorios de horario y asistencia."
     },
     {
-        title: "Reglamento Interior de Trabajo",
-        description: "Elaboración y registro del Reglamento Interior de Trabajo ante el Centro Federal de Conciliación y Registro Laboral."
+        title: "Reglamento Interior de Trabajo (CFCRL)",
+        description: "Elaboración, actualización y registro del Reglamento Interior de Trabajo ante el Centro Federal de Conciliación y Registro Laboral (CFCRL), así como asesoría en relaciones con sindicatos y contratos colectivos de trabajo (CCT)."
     },
     {
-        title: "Consultoría en Asuntos Laborales",
-        description: "Atención de consultas sobre cualquier asunto laboral tales como subcontratación, sustitución patronal, teletrabajo, ley silla, trabajos especiales, condiciones de trabajo y pago de prestaciones."
+        title: "Consultoría y gobierno corporativo",
+        description: "Atención continua de consultas sobre subcontratación especializada (REPSE), sustitución patronal, teletrabajo, Ley Silla, trabajos especiales, gobierno corporativo en políticas de recursos humanos, condiciones de trabajo y pago de prestaciones."
     },
     {
-        title: "Gestión de Terminación de Relaciones Laborales",
-        description: "Gestión de terminación de las relaciones de trabajo. Llevamos a cabo negociaciones con trabajadores para dar por terminado el vínculo laboral por mutuo acuerdo, o bien para rescindir el contrato de trabajo por causas imputables al trabajador."
+        title: "Terminación de relaciones laborales",
+        description: "Gestión estratégica de desvinculaciones y bajas de personal. Conducimos negociaciones directas para dar por terminado el vínculo laboral por mutuo acuerdo o para rescindir el contrato por causas justificadas imputables al trabajador, reduciendo el riesgo de demanda."
     },
     {
-        title: "Cálculo de Finiquitos y Liquidaciones",
-        description: "Cálculo de finiquito o liquidación por la terminación de las relaciones de trabajo, elaboración de convenios ya sea privados o ante el Centro de Conciliación Laboral, redacción de cartas de renuncia, recibos de finiquito."
+        title: "Finiquitos, liquidaciones y convenios",
+        description: "Cálculo preciso de finiquitos y liquidaciones conforme a la ley, redacción de cartas de renuncia, recibos de finiquito y elaboración y ratificación de convenios privados o ante el Centro de Conciliación Laboral (CCL CDMX y Edomex)."
     },
     {
-        title: "Representación Legal en Conflictos Laborales",
-        description: "Representación en conflictos y defensa de nuestros clientes ante el Centro de Conciliación Laboral, Tribunales Laborales o Juntas de Conciliación y Arbitraje ya sean Locales o Federales."
+        title: "Representación en conciliación laboral",
+        description: "Representación legal patronal y defensa de su empresa en audiencias prejudiciales ante el Centro de Conciliación Laboral, así como en procedimientos ante Tribunales Laborales o Juntas de Conciliación y Arbitraje locales y federales."
     },
     {
-        title: "Litigio Laboral",
-        description: "Elaboración y presentación de escritos de contestación de demanda, ofrecimiento de pruebas y objeción de pruebas de la contraparte, de contrarréplica, así como la comparecencia y desahogo de audiencias preliminar y de juicio ante los Tribunales Laborales. Defendemos los intereses de nuestros clientes en todas las instancias incluyendo el juicio de amparo."
+        title: "Litigio laboral y juicio de amparo",
+        description: "Elaboración y presentación de contestaciones de demanda, ofrecimiento y objeción de pruebas, contrarréplica y comparecencia en audiencias preliminar y de juicio ante Tribunales Laborales. Defendemos el patrimonio de su empresa en todas las instancias, incluyendo el juicio de amparo."
     }
 ];
 ---
 
-<BaseLayout title="Asesoría a Empresas" description="Nuestros servicios están enfocados a reducir conflictos con la empresa y mejorar su estructura operativa.">
+<BaseLayout title="Abogado Laboral para Empresas CDMX" description="Abogado laboral para empresas en CDMX y Edomex. Asesoría corporativa, cumplimiento normativo, gobierno corporativo, derecho mercantil y litigio.">
     <ServiceDetail 
-        title="Asesoría a Empresas" 
-        description="Nuestros servicios están enfocados a reducir conflictos con la empresa y mejorar su estructura operativa." 
+        title="Asesoría Laboral para Empresas" 
+        subtitle="Defensa patronal, contratos y cumplimiento en CDMX y Estado de México"
+        description="Defensa patronal y asesoría laboral corporativa en CDMX y Estado de México. Protegemos a su empresa con cumplimiento normativo ante la Ley Federal del Trabajo (LFT), contratos, gobierno corporativo, derecho mercantil y prevención de litigios laborales." 
         services={services} 
     />
 </BaseLayout>

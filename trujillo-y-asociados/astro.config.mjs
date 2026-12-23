@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://www.abogadostrujilloyasociados.com.mx',
+  trailingSlash: 'always',
   output: 'static',
   integrations: [
     sitemap(),

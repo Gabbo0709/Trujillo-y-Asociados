@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trujilloasociados.com/sitemap-index.xml
+Sitemap: https://www.abogadostrujilloyasociados.com.mx/sitemap-index.xml

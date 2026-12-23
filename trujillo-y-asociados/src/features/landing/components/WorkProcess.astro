@@ -23,21 +23,21 @@ const defaultSteps: ProcessStep[] = [
   {
     title: "Diagnóstico",
     subtitle: "Situación inicial",
-    description: "Revisamos su situación y documentación relevante para identificar riesgos y oportunidades con precisión.",
+    description: "Revisamos su situación, contrato, recibos y documentación relevante para identificar riesgos, derechos y el cálculo exacto que le corresponde.",
     image: processDiagnostico,
     imageAlt: "Manos de un consultor revisando contratos y documentos legales sobre un escritorio de madera."
   },
   {
     title: "Estrategia",
     subtitle: "Plan de acción",
-    description: "Diseñamos una estrategia legal personalizada y preventiva adaptada a los objetivos específicos de su empresa o caso.",
+    description: "Diseñamos una estrategia legal personalizada, ya sea conciliación prejudicial, negociación de liquidación o prevención laboral para su empresa.",
     image: processEstrategia,
     imageAlt: "Equipo de abogados analizando y planificando la estrategia legal en una mesa de juntas."
   },
   {
     title: "Resolución",
     subtitle: "Defensa y ejecución",
-    description: "Implementamos la defensa o negociación con firmeza y profesionalismo, asegurando la protección de su patrimonio y derechos.",
+    description: "Implementamos la defensa o negociación ante el Centro de Conciliación y los Tribunales Laborales con firmeza, protegiendo su patrimonio y derechos.",
     image: processResolucion,
     imageAlt: "Cierre exitoso mediante apretón de manos profesional dentro de un despacho legal."
   }
@@ -53,7 +53,7 @@ const { steps = defaultSteps } = Astro.props;
       <p class="process-subtitle">Método simple y claro.</p>
     </div>
     <a href={ROUTES.FIRM} class="process-cta-link">
-      <span class="cta-text">Sobre Nosotros</span>
+      <span class="cta-text">Conozca nuestra firma</span>
       <span class="icon-holder" aria-hidden="true">
         <Fragment set:html={IconArrow} />
       </span>

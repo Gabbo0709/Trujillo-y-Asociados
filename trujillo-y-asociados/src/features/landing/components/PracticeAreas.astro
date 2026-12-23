@@ -16,25 +16,25 @@ export interface Props {
 
 const defaultItems: AreaItem[] = [
   {
-    title: "Asesoría Preventiva",
-    description: "Nuestro equipo de abogados no solo resuelve conflictos, también aporta un asesoramiento para evitarlos antes de que sucedan y garantizar de este modo el cumplimiento normativo, para lograr un mejor entorno laboral."
+    title: "Asesoría laboral preventiva",
+    description: "Diseñamos esquemas de cumplimiento normativo y auditoría preventiva para evitar conflictos, multas de la STPS y contingencias patronales, fortaleciendo un entorno de trabajo estable."
   },
   {
-    title: "Contratación",
-    description: "Elaboración, revisión y actualización de los contratos de trabajo a la medida de sus necesidades (por obra o tiempo determinado, por temporada o por tiempo indefinido, sujeto a prueba o capacitación inicial)."
+    title: "Contratación y seguridad social",
+    description: "Elaboración, revisión y actualización de contratos individuales de trabajo a la medida (obra o tiempo determinado, temporada, tiempo indefinido, prueba o capacitación inicial) y cumplimiento en seguridad social."
   },
   {
     title: "Revisión de finiquitos y liquidaciones",
-    description: "Verificación de que el cálculo al momento de terminar la relación laboral cumpla estrictamente con lo previsto en la Ley Federal del Trabajo, así como elaboración y ratificación de convenios de terminación de la relación de trabajo."
+    description: "Verificamos que el cálculo al terminar la relación laboral cumpla estrictamente con la Ley Federal del Trabajo, además de elaborar y ratificar convenios ante el Centro de Conciliación Laboral (CCL CDMX y Edomex)."
   },
   {
     title: "Demandas por despido injustificado",
-    description: "Asesoría para exigir la indemnización constitucional (3 meses de salario) o reinstalación, prima de antigüedad y salarios vencidos, así como las prestaciones adeudadas."
+    description: "Defensa especializada para trabajadores ante los Tribunales Laborales para exigir indemnización constitucional (3 meses de salario) o reinstalación, prima de antigüedad, salarios vencidos y prestaciones adeudadas."
   }
 ];
 
 const {
-  subtitle = "Ofrecemos una gama completa de servicios que abarcan todos los aspectos del derecho laboral. Nuestro enfoque se centra en brindar soluciones prácticas y efectivas tanto para trabajadores como para los patrones, lo que redunda en otorgar una asesoría integral más certera y eficaz a nuestros clientes.",
+  subtitle = "Si busca un abogado laboral en la Ciudad de México o el Estado de México, ofrecemos asesoría corporativa y defensa jurídica integral bajo la Ley Federal del Trabajo (LFT). Brindamos soluciones prácticas en derecho laboral, seguridad social y litigio laboral para trabajadores y empresas.",
   items = defaultItems
 } = Astro.props;
 
@@ -57,7 +57,7 @@ const {
     <hgroup class="header-content">
       <h2 id="practice-areas-heading" class="section-title">
         <span class="title-line">Áreas de resolución y</span>
-        <span class="title-line">prevención de conflictos</span>
+        <span class="title-line">prevención en derecho laboral</span>
       </h2>
       <p class="section-subtitle">{subtitle}</p>
     </hgroup>
@@ -134,7 +134,7 @@ const {
 
   .section-subtitle {
     font-size: var(--text-base);
-    color: #ffffff;
+    color: var(--color-text-body);
     line-height: 1.6;
     font-weight: var(--font-weight-medium);
     text-align: center;
