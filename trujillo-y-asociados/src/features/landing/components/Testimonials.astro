@@ -40,7 +40,7 @@ const {
 } = Astro.props;
 
 // Process the raw PNG local asset through Astro's image optimizer pipeline to generate a lightweight WebP version
-const optimizedPleca = await getImage({ src: plecaPatternRaw, format: 'webp' });
+const optimizedPleca = await getImage({ src: plecaPatternRaw, format: 'webp', width: 1440, quality: 65 });
 ---
 
 <section id="testimonios" class="testimonials-section" aria-labelledby="testimonials-heading">

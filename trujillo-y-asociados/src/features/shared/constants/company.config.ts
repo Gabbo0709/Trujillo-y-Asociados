@@ -30,6 +30,7 @@ export interface CompanyConfig {
     readonly phoneWhatsApp: string;
     readonly email: string;
   };
+  readonly mapsUrl: string;
   readonly openingHours: readonly string[];
 }
 
@@ -61,5 +62,6 @@ export const COMPANY_CONFIG: CompanyConfig = {
     phoneWhatsApp: "+525522723351",
     email: "despachotrujilloyasociados@gmail.com",
   },
+  mapsUrl: "https://maps.app.goo.gl/ypJ2h25fwe5J2Yrr5",
   openingHours: ["Mo-Fr 09:00-18:00"],
 } as const;

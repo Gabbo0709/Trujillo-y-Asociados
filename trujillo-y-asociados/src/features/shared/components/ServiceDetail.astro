@@ -3,11 +3,12 @@ import type { Service } from "@shared/types/service.type";
 
 export interface Props {
     title: string;
+    subtitle?: string;
     description: string;
     services: Service[];
 }
 
-const { title, description, services } = Astro.props as Props;
+const { title, subtitle = title, description, services } = Astro.props as Props;
 ---
 
 <header class="hero-corporate" aria-labelledby="hero-corporate-heading">
@@ -18,7 +19,7 @@ const { title, description, services } = Astro.props as Props;
 </header>
 
 <section class="services-container" aria-labelledby="services-heading">
-    <h2 id="services-heading" class="sr-only">{title}</h2>
+    <h2 id="services-heading" class="sr-only">{subtitle}</h2>
     <ul class="services-list">
         {services.map((service, index) => {
             const cardTitleId = `service-title-${index}`;
@@ -42,7 +43,7 @@ const { title, description, services } = Astro.props as Props;
         flex-direction: column;
         justify-content: center;
         text-align: left;
-        padding-block: var(--space-12);
+        padding-block: var(--space-8);
         padding-inline: var(--layout-padding-inline);
         background-color: var(--color-bg-primary);
     }
@@ -51,22 +52,25 @@ const { title, description, services } = Astro.props as Props;
         display: flex;
         flex-direction: column;
         gap: var(--space-4);
-        max-width: 85ch;
+        width: 100%;
+        max-width: min(100%, 110ch);
     }
     
     .corporate-title {
-        font-size: var(--text-heading);
+        font-size: var(--text-title);
         font-weight: var(--font-weight-bold);
         color: var(--color-text-title);
-        padding-block: var(--space-4);
+        line-height: 1.05;
+        padding-block: var(--space-2);
+        overflow-wrap: break-word;
     }
 
     .corporate-description {
-        font-size: var(--text-xl);
+        font-size: var(--text-lg);
         color: var(--color-text-body);
         font-weight: var(--font-weight-medium);
-        max-width: 55ch;
-        line-height: 1.2;
+        max-width: 78ch;
+        line-height: 1.35;
     }
 
     .services-container {
@@ -74,8 +78,8 @@ const { title, description, services } = Astro.props as Props;
         background-color: var(--color-bg-primary);
         flex-direction: column;
         padding-inline: var(--layout-padding-inline);
-        padding-block: var(--space-8);
-        gap: var(--space-8);
+        padding-block: var(--space-6);
+        gap: var(--space-6);
         align-items: center;
         width: 100%;
     }
@@ -118,6 +122,21 @@ const { title, description, services } = Astro.props as Props;
         line-height: 1.6;
         max-width: 90ch;
         opacity: 0.95;
+    }
+
+    @media (width < 480px) {
+        .hero-corporate {
+            padding-inline: var(--space-6);
+            padding-block: var(--space-6);
+        }
+
+        .corporate-title {
+            font-size: var(--text-3xl);
+        }
+
+        .services-container {
+            padding-inline: var(--space-6);
+        }
     }
 
     @media (width >= 768px) {

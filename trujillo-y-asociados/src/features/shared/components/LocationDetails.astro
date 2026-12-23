@@ -8,7 +8,7 @@ import { ROUTES } from '@shared/constants/navigation';
 import { COMPANY_CONFIG } from '@shared/constants/company.config';
 
 export interface Props {
-  headingLevel?: 'h2' | 'h3' | 'h4';
+  headingLevel?: 'h1' | 'h2' | 'h3' | 'h4';
   title?: string;
   subtitle?: string;
   description?: string;
@@ -22,11 +22,18 @@ const {
   subtitle = "Ciudad de México y Estado de México",
   description = "Nuestra sede principal en Ciudad de México cuenta con instalaciones acondicionadas para brindar una atención profesional, confidencial y personalizada en materia de derecho laboral, ofreciendo representación jurídica integral en la CDMX y el Estado de México (Área Metropolitana).",
   schedule = "Lunes a Viernes: 9:00 AM - 6:00 PM",
-  mapsUrl = "https://maps.app.goo.gl/j3RNVwiawjxmcvKf9"
+  mapsUrl = COMPANY_CONFIG.mapsUrl
 } = Astro.props;
 
 const formattedAddress = COMPANY_CONFIG.address.formatted;
 const Heading = headingLevel;
+const mapCardHeadingLevelMap: Record<'h1' | 'h2' | 'h3' | 'h4', 'h2' | 'h3' | 'h4' | 'h5'> = {
+  h1: 'h2',
+  h2: 'h3',
+  h3: 'h4',
+  h4: 'h5',
+};
+const MapCardHeading = mapCardHeadingLevelMap[headingLevel];
 ---
 
 <section class="sede-details-section" aria-labelledby="details-title">
@@ -112,7 +119,7 @@ const Heading = headingLevel;
         />
       </picture>
       <figcaption class="map-card-footer">
-        <h3 class="map-card-title">{COMPANY_CONFIG.name}</h3>
+        <MapCardHeading class="map-card-title">{COMPANY_CONFIG.name}</MapCardHeading>
         <p class="map-card-text">{COMPANY_CONFIG.address.addressLocality} ({COMPANY_CONFIG.address.addressRegion})</p>
         <a 
           href={mapsUrl} 

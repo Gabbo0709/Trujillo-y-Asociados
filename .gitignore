@@ -1,1 +1,12 @@
 .vercel
+seo_payload*.json
+lh_report.json
+analysis_result.json
+extracted_payload.json
+final_analysis.json
+seo.json
+seo_clean.json
+analyze.cjs
+parse.py
+parse_json.cjs
+.agents/scratch/

@@ -42,8 +42,8 @@ const { metrics = defaultMetrics } = Astro.props;
   <section class="stats-metrics-list" aria-label="Métricas de éxito de la firma">
     {metrics.map((metric) => (
       <article class="stat-card">
-        <h3 class="stat-value">{metric.value}</h3>
-        <h4 class="stat-label">{metric.label}</h4>
+        <p class="stat-value">{metric.value}</p>
+        <p class="stat-label">{metric.label}</p>
         <p class="stat-description">{metric.description}</p>
       </article>
     ))}

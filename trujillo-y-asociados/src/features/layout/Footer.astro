@@ -34,7 +34,7 @@ const currentYear = new Date().getFullYear();
     </nav>
 
     <address class="footer-contact-block">
-      <a href="https://maps.app.goo.gl/ypJ2h25fwe5J2Yrr5" target="_blank" rel="noopener noreferrer" class="footer-map-link">
+      <a href={COMPANY_CONFIG.mapsUrl} target="_blank" rel="noopener noreferrer" class="footer-map-link">
         {COMPANY_CONFIG.address.streetAddress}, Col. {COMPANY_CONFIG.address.neighborhood}<br/>
         {COMPANY_CONFIG.address.addressLocality}, {COMPANY_CONFIG.address.postalCode} {COMPANY_CONFIG.address.addressRegion}
       </a>

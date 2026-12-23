@@ -8,11 +8,11 @@ export interface NavItem {
  */
 export const ROUTES = {
   HOME: '/',
-  FIRM: '/nuestra-firma',
-  WORKERS_ADVISORY: '/asesoria-trabajadores',
-  CORPORATE_ADVISORY: '/asesoria-empresas',
-  CONTACT: '/contacto',
-  CONTACT_FORM: '/contacto#formulario-contacto',
+  FIRM: '/nuestra-firma/',
+  WORKERS_ADVISORY: '/asesoria-trabajadores/',
+  CORPORATE_ADVISORY: '/asesoria-empresas/',
+  CONTACT: '/contacto/',
+  CONTACT_FORM: '/contacto/#formulario-contacto',
 } as const;
 
 /**
